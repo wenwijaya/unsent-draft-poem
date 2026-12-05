@@ -1,0 +1,1 @@
+{"description":"One poem about the last message never sent, written to entry.txt.","license":"MIT","name":"unsent-draft-poem","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
